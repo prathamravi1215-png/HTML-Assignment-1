@@ -1,3 +1,8 @@
+<!--
+    Section      : B.Tech Core - Sec D
+    Project Name : Personal Portfolio Website (Web Dev I Lab Assignment 1)
+    Page Name    : index.html
+-->
 <!DOCTYPE html>
 <html lang="en">
 
@@ -14,8 +19,9 @@
     <header>
         <h1>Pratham Ravi</h1>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
+                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -56,22 +62,20 @@
         <section id="projects">
             <h2>My Projects</h2>
 
-            <ul>
-                <li>
-                    <strong>Personal Portfolio Website:</strong>
-                    A website to showcase my skills, projects and contact details.
-                </li>
+            <article>
+                <h3>Personal Portfolio Website</h3>
+                <p>A website to showcase my skills, projects and contact details.</p>
+            </article>
 
-                <li>
-                    <strong>Student Management System:</strong>
-                    A basic project to manage student information.
-                </li>
+            <article>
+                <h3>Student Management System</h3>
+                <p>A basic project to manage student information.</p>
+            </article>
 
-                <li>
-                    <strong>DuesDesk:</strong>
-                    An invoice management system to track payments and outstanding dues.
-                </li>
-            </ul>
+            <article>
+                <h3>DuesDesk</h3>
+                <p>An invoice management system to track payments and outstanding dues.</p>
+            </article>
         </section>
 
         <!-- Skills Section -->
@@ -79,35 +83,35 @@
             <h2>Technical Skills</h2>
 
             <table border="1">
-                <tr>
-                    <th>Skill</th>
-                    <th>Learning Level</th>
-                </tr>
-
-                <tr>
-                    <td>HTML</td>
-                    <td>Beginner</td>
-                </tr>
-
-                <tr>
-                    <td>CSS</td>
-                    <td>Beginner</td>
-                </tr>
-
-                <tr>
-                    <td>JavaScript</td>
-                    <td>Beginner</td>
-                </tr>
-
-                <tr>
-                    <td>Python</td>
-                    <td>Beginner</td>
-                </tr>
-
-                <tr>
-                    <td>Git and GitHub</td>
-                    <td>Beginner</td>
-                </tr>
+                <caption>Technical skills and learning levels</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Learning Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Git and GitHub</td>
+                        <td>Beginner</td>
+                    </tr>
+                </tbody>
             </table>
         </section>
 
@@ -115,7 +119,8 @@
         <section id="contact">
             <h2>Contact Me</h2>
 
-            <form action="#" method="get">
+            <!-- Replace the email below with your own email address -->
+            <form action="prathamravi1215@gmail.com" method="post" enctype="text/plain">
 
                 <label for="name">Name:</label>
                 <input
@@ -161,18 +166,15 @@
     <footer>
         <hr>
 
-        <p>© 2026 Pratham Ravi. All Rights Reserved.</p>
+        <p>&copy; 2026 Pratham Ravi. All Rights Reserved.</p>
 
         <p>
-            <a href="https://github.com/prathamravi1215-png">
-                GitHub
-            </a>
+            <a href="https://github.com/prathamravi1215-png">GitHub</a>
             |
-            <a href="https://www.linkedin.com/in/pratham-ravi-4ba89b432/">
-                LinkedIn
-            </a>
+            <a href="https://www.linkedin.com/in/pratham-ravi-4ba89b432/">LinkedIn</a>
         </p>
     </footer>
 
 </body>
+
 </html>
